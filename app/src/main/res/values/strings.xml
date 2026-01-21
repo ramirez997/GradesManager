@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Grade Manager</string>
+    <string name="title">Grade Manager Pro</string>
+    <string name="subject_hint">Subject</string>
+    <string name="grade_hint">Grade</string>
+    <string name="weight_hint">Weight</string>
+    <string name="add_button">Add Grade</string>
+    <string name="toast_success">Grade added successfully!</string>
+    <string name="toast_error">Fill all fields correctly</string>
+    <string name="avg_label">Weighted Avg:</string>
+    <string name="clear_button">Clear All</string>
+</resources>

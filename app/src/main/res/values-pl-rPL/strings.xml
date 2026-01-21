@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Menedżer Ocen</string>
+    <string name="title">Menedżer Ocen Pro</string>
+    <string name="subject_hint">Przedmiot</string>
+    <string name="grade_hint">Ocena</string>
+    <string name="weight_hint">Waga</string>
+    <string name="add_button">Dodaj Ocenę</string>
+    <string name="toast_success">Ocena została dodana!</string>
+    <string name="toast_error">Wypełnij wszystkie pola poprawnie</string>
+    <string name="avg_label">Średnia ważona:</string>
+    <string name="clear_button">Wyczyść</string>
+</resources>
